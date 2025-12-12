@@ -1,0 +1,6 @@
+@ClickUp.Platform.u20201a293_HostAddress = http://localhost:5091
+
+GET {{ClickUp.Platform.u20201a293_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
